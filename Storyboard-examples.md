@@ -15,9 +15,11 @@ Before:
 	}  
 ]`  
 After:  
-`"states": [  
-	{  
-		"template": "pulse",  
-		"time": ["start:57", "start:123", "start:153"]  
-	}  
-]`  
+ ```json
+"states": [
+	{
+		"template": "pulse",
+		"time": ["start:57", "start:123", "start:153"]
+	}
+]
+```
