@@ -6,7 +6,7 @@
 ***
 
 # Object states
-## time
+### time
 > if `time` is not set and this is a scene object (i.e. text or sprite), this scene object is not spawned unless manually spawned by a trigger.
 * `"start:<NoteID>"`: Time of the specified note
 * `"end:<NoteID>"`: End time of this note (Like the end of a hold)
