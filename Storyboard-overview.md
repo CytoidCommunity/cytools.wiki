@@ -16,4 +16,4 @@
 ***
 
 # Examples
-1. Simplifying repeated template calls
+1. [Simplifying repeated template calls](https://github.com/CytoidCommunity/cytools/wiki/Storyboard-examples#simplifying-repeated-template-calls)
